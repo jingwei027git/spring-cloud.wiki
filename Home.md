@@ -7,3 +7,18 @@ Welcome to the spring-cloud wiki!
 >> rabbitmqctl set_permissions david ".*" ".*" ".*"
 >> rabbitmqctl list_user_permissions david
 ```
+
+### spring-boot-starter-data-redis Settings:
+```
+(1) redis.windows.conf (windows) : uncomment # requirepass ==> requirepass 12345678
+(2) C:\Program Files\Redis>redis-cli -h localhost -p 6379 -a 12345678
+(3) localhost:6379> config set requirepass "12345"
+(4) localhost:6379> auth 12345
+(5) OK
+```
+
+```
+spring.redis.host=localhost
+spring.redis.password=12345
+spring.redis.port=6379
+```

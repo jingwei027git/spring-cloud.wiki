@@ -1,5 +1,11 @@
 Welcome to the spring-cloud wiki!
 
+## Boot Sequence ###
+1. Eureka Server
+1. Config Server
+1. Zuul Gateway
+1. Domain-service or Web-action 
+
 ### spring-cloud-bus-rabbitmq Settings:
 ```
 >> rabbitmqctl add_user david 2lduoijr

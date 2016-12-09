@@ -28,3 +28,8 @@ spring.redis.host=localhost
 spring.redis.password=12345
 spring.redis.port=6379
 ```
+
+### spring-session with spring-boot-starter-data
+```
+http://www.infoq.com/cn/articles/Next-Generation-Session-Management-with-Spring-Session
+```

@@ -16,24 +16,24 @@ Welcome to the spring-cloud wiki!
 
 ## Install rabbitmq (spring cloud bus):
 ```
->> rabbitmqctl add_user david 2lduoijr
->> rabbitmqctl set_user_tags david monitoring policymaker
->> rabbitmqctl set_permissions david ".*" ".*" ".*"
->> rabbitmqctl list_user_permissions david
+>> rabbitmqctl add_user softpower ************3
+>> rabbitmqctl set_user_tags softpower monitoring policymaker **(ignore this line)**
+>> rabbitmqctl set_permissions softpower ".*" ".*" ".*"
+>> rabbitmqctl list_user_permissions softpower
 ```
 
 ## Install redis (spring session):
 ```
-(1) redis.windows.conf (windows) : uncomment # requirepass ==> requirepass 12345678
-(2) C:\Program Files\Redis>redis-cli -h localhost -p 6379 -a 12345678
-(3) localhost:6379> config set requirepass "12345"
-(4) localhost:6379> auth 12345
+(1) redis.windows.conf (windows) : uncomment # requirepass ==> requirepass ************3
+(2) C:\Program Files\Redis>redis-cli -h localhost -p 6379 -a ************3
+(3) localhost:6379> config set requirepass "************3"
+(4) localhost:6379> auth ************3
 (5) OK
 ```
 
 ```
 spring.redis.host=localhost
-spring.redis.password=12345
+spring.redis.password=************3
 spring.redis.port=6379
 ```
 

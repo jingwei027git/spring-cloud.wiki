@@ -4,7 +4,15 @@ Welcome to the spring-cloud wiki!
 1. Eureka Server
 1. Config Server
 1. Zuul Gateway
-1. Domain-service or Web-action 
+1. Domain-service or Web-action
+
+## Universal username and password ##
+1. username `softpower`
+1. password `************3`
+
+## Install MySql and create database ###
+1. name `spring-cloud`
+1. collation `utf8mb4_general_ci`
 
 ### spring-cloud-bus-rabbitmq Settings:
 ```

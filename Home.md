@@ -14,7 +14,7 @@ Welcome to the spring-cloud wiki!
 1. name `spring-cloud`
 1. collation `utf8mb4_general_ci`
 
-### spring-cloud-bus-rabbitmq Settings:
+### Install rabbitmq (spring cloud bus):
 ```
 >> rabbitmqctl add_user david 2lduoijr
 >> rabbitmqctl set_user_tags david monitoring policymaker
@@ -22,7 +22,7 @@ Welcome to the spring-cloud wiki!
 >> rabbitmqctl list_user_permissions david
 ```
 
-### spring-boot-starter-data-redis Settings:
+### Install redis (spring session):
 ```
 (1) redis.windows.conf (windows) : uncomment # requirepass ==> requirepass 12345678
 (2) C:\Program Files\Redis>redis-cli -h localhost -p 6379 -a 12345678

@@ -41,3 +41,9 @@ spring.redis.port=6379
 ```
 http://www.infoq.com/cn/articles/Next-Generation-Session-Management-with-Spring-Session
 ```
+
+
+## spring-web
+```
+(1) Login account is admin / admin123
+```

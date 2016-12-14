@@ -1,6 +1,6 @@
 Welcome to the spring-cloud wiki!
 
-![LoginPage](https://drive.google.com/open?id=0B-2luXxvLOiJb25xYy15WTZTTUk)
+![LoginPage](https://drive.google.com/uc?id=0B-2luXxvLOiJb25xYy15WTZTTUk)
 
 ## Boot Sequence ###
 1. Eureka Server

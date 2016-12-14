@@ -47,5 +47,5 @@ http://www.infoq.com/cn/articles/Next-Generation-Session-Management-with-Spring-
 ```
 (1) Before launch spring web, EUREKA server and CONFIG server should boot ready.
 (2) Account is admin / admin123
-(3) For developer should run "npm install" at <your_path>/cloud-web-action/src/main/resources/templates
+(3) For developer should run "npm install" at <your_path>/cloud-web-action/src/main/resources/templates on first time.
 ```

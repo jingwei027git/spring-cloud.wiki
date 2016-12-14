@@ -45,6 +45,6 @@ http://www.infoq.com/cn/articles/Next-Generation-Session-Management-with-Spring-
 
 ## spring-web
 ```
-(1) Before launch spring web, eureka and config server should boot ready.
-(1) Login account is admin / admin123
+(1) Before launch spring web, EUREKA server and CONFIG server should boot ready.
+(2) account is admin / admin123
 ```

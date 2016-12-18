@@ -28,7 +28,7 @@ Welcome to the spring-cloud wiki!
 ```
 (1) redis.windows.conf (windows) : uncomment # requirepass ==> requirepass ************3
 (2) C:\Program Files\Redis>redis-cli -h localhost -p 6379 -a ************3
-(3) localhost:6379> config set requirepass "************3"
+(3) localhost:6379> config set requirepass ************3
 (4) localhost:6379> auth ************3
 (5) OK
 ```
